@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+
+Qwen2.5-0.5B
+Chinese-DeepSeek-R1-Distill-data-110k
